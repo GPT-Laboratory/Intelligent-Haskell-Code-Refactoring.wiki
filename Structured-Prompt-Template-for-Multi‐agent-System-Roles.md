@@ -8,6 +8,8 @@ This page defines the standard template for designing prompts within our multi-a
 **[Agent Identifier]**
 
 ---
+[Prompt_technology_template_v3.pdf](https://github.com/user-attachments/files/21917026/Prompt_technology_template_v3.pdf)
+
 
 ## 📝 Prompt Title
 **[Descriptive Title of the Prompt]**
